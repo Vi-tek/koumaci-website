@@ -1,6 +1,6 @@
 # Website for Koumáci 
 
-Koumáci is a non-commercial/educational company used for school project. The company brings the idea of S.T.E.M. products into Czech Republic. It focuses on the development and manufacture of these products for children and eldery. Helping them to learn and understand principles of science, technology, electronics and math playfully.
+Koumáci is a non-commercial/educational company used for school project. The company brings the idea of S.T.E.M. products into Czech Republic. It focuses on the development and manufacture of these products for children and eldery. Helping them to learn and understand principles of science, technology, engineering and mathematics playfully.
 
 ## Disclaimer
 This project is a **school/educational project** and is not affiliated with KiwiCo.
