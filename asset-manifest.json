@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/koumaci-website/static/css/main.26a72374.css",
+    "main.js": "/koumaci-website/static/js/main.69ff8e51.js",
+    "static/js/453.289fe1f9.chunk.js": "/koumaci-website/static/js/453.289fe1f9.chunk.js",
+    "static/media/kiwico-megahand.mp4": "/koumaci-website/static/media/kiwico-megahand.07bc3815e1fd76245bda.mp4",
+    "static/media/kiwico-dinosaur.mp4": "/koumaci-website/static/media/kiwico-dinosaur.648bb17664e0f73abca7.mp4",
+    "static/media/kiwico-deliverybot.mp4": "/koumaci-website/static/media/kiwico-deliverybot.47cf9b9e5d7c2af12dc7.mp4",
+    "static/media/kiwico-1.gif": "/koumaci-website/static/media/kiwico-1.2e6129bc6499738f7d5a.gif",
+    "static/media/kiwico-2.gif": "/koumaci-website/static/media/kiwico-2.b0d122c2eba78f53a85a.gif",
+    "static/media/kiwico-3.gif": "/koumaci-website/static/media/kiwico-3.4a37d0b7532235a306aa.gif",
+    "index.html": "/koumaci-website/index.html",
+    "main.26a72374.css.map": "/koumaci-website/static/css/main.26a72374.css.map",
+    "main.69ff8e51.js.map": "/koumaci-website/static/js/main.69ff8e51.js.map",
+    "453.289fe1f9.chunk.js.map": "/koumaci-website/static/js/453.289fe1f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.26a72374.css",
+    "static/js/main.69ff8e51.js"
+  ]
+}
