@@ -9,4 +9,5 @@ All KiwiCo assets used in this project remain the property of KiwiCo
 ## Credits
 - KiwiCo: Original assets and designs used in this project. [Website](https://kiwico.com)
 - Crunchlabs: Inspiration, [Website](https://crunchlabs.com)
-- Contributors: [Ma-Tes](https://github.com/Ma-Tes) 
+- Contributors: [Ma-tes](https://github.com/Ma-Tes) & [DanielWeber1](https://github.com/DanielWeber1)
+- 
